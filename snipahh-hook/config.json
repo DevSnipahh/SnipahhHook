@@ -1,0 +1,41 @@
+{
+  "site": {
+    "title": "snipahh hook",
+    "discordUrl": "https://discord.gg/your-server",
+    "buyUrl": "#"
+  },
+  "embed": {
+    "title": "snipahh hook",
+    "description": "$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$",
+    "themeColor": "#20dfaf",
+    "imageUrl": "/media/logo.png",
+    "siteUrl": "https://your-domain.com"
+  },
+  "ui": {
+    "rainbow": {
+      "top": ["#38b0da", "#cb46cd", "#cce335", "#cb46cd", "#38b0da"],
+      "bottom": ["#1d5e74", "#6c256d", "#6d791c", "#6c256d", "#1d5e74"]
+    },
+    "logoutMessageColor": "red"
+  },
+  "behavior": {
+    "maxPopupWindows": 3,
+    "popupWindowWidth": 480,
+    "popupWindowHeight": 260,
+    "popupVelocity": 15,
+    "popupTickMs": 50,
+    "alertIntervalMs": 30000,
+    "phrases": ["hooked", "snipahh", "get hooked"],
+    "searches": ["snipahh", "snipahh hook"],
+    "backgroundImages": [
+      "media/bg-1.png",
+      "media/bg-2.png",
+      "media/bg-3.png",
+      "media/bg-4.png",
+      "media/bg-5.png",
+      "media/bg-6.png",
+      "media/bg-7.png",
+      "media/bg-8.png"
+    ]
+  }
+}
