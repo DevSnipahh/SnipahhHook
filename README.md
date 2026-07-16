@@ -1,4 +1,4 @@
-# snipahh hook
+# Snipahh hook
 
 A self-contained browser troll page. No build step, no dependencies, no server required. Drop it anywhere that serves static files and it works.
 
